@@ -1,0 +1,30 @@
+{
+  "seconds": 188.7,
+  "python": "3.13.11",
+  "torch": "2.14.0+cpu",
+  "numpy": "2.5.3",
+  "pillow": "12.3.0",
+  "matplotlib": "3.11.2",
+  "lmdb": "1.7.5",
+  "onnxruntime": "1.30.0",
+  "device": "CPU (2 threads)",
+  "schema": {
+    "train1": [
+      "image_hr",
+      "image_lr",
+      "label",
+      "num"
+    ],
+    "train2": [
+      "image_hr",
+      "image_lr",
+      "label",
+      "num"
+    ]
+  },
+  "sha256": {
+    "train1.mdb": "3eeac271f8e124a9ef58fdc84dff48ed2dcf199d101288fbb31196c7f3b4d151",
+    "train2.mdb": "d92eb5ee2022af0111258905ebd2e3cbcfc76e8e55a85e8c4cfee201d1d8002a",
+    "rec.onnx": "e8770c967605983d1570cdf5352041dfb68fa0c21664f49f47b155abd3e0e318"
+  }
+}

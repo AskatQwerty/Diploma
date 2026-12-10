@@ -1,0 +1,21 @@
+{
+  "routerbench_ref": "784021482c3f320c6619ed4b3bb3b41a21424fcb",
+  "routerbench_sha256": "ba4f77f19517610a707c374e99322d7750c30fc4ae7ff5527888595a1e65d36d",
+  "gsm_train_ref": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "gsm_train_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "cheap": "gpt-3.5-turbo-1106",
+  "strong": "gpt-4-1106-preview",
+  "train_categories": ["grade-school-math", "hellaswag"],
+  "transfer_dev": "arc-challenge",
+  "reserved_final": "winogrande",
+  "dev_modulo": 5,
+  "near_duplicate_cosine": 0.86,
+  "seed": 741,
+  "ridge_alpha": 3.0,
+  "tfidf_max_features": 20000,
+  "threshold_percentiles": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100],
+  "budget_usd_per_1000": {"arc-challenge": [0.3,0.5,0.7], "grade-school-math": [2,3,4]},
+  "cpu_usd_per_core_hour_assumption": 0.10,
+  "bootstrap_draws": 2000,
+  "success_pp_at_two_adjacent_budgets": 1
+}

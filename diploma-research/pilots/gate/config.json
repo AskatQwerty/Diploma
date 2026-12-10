@@ -1,0 +1,11 @@
+{
+  "seeds": [137, 251, 509],
+  "source_split_seed": 911, "new_split_seed": 18017, "sequence_seed": 27233,
+  "cnn_originals": 28000, "old_controller_originals": 11520,
+  "old_val_originals": 4320, "old_calibration_originals": 4320,
+  "gate_streams": 48, "calibration_streams": 16, "validation_streams": 8,
+  "batches": 16, "images_per_batch": 14, "history": 4, "horizon": 3, "period": 4,
+  "dark_factor": 0.30, "blur_kernel": 5, "clean_length": [2, 4], "long_length": [5, 8],
+  "rates": [0.005, 0.02, 0.05], "threshold_ce": 0.01, "controller_epochs": 100,
+  "controller_lr": 0.008, "primary": "batch_bn", "secondary": "source_bn"
+}

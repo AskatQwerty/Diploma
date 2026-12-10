@@ -1,0 +1,18 @@
+{
+  "seconds": 32.21865970000181,
+  "torch": "2.13.0+cu126",
+  "numpy": "2.4.6",
+  "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+  "matplotlib": "3.11.2",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "input_sha256": {
+    "train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+    "train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c"
+  },
+  "unique_pixels_training_pool": 60000,
+  "train_rare": 480,
+  "selection_rare": 60,
+  "adapt_new_views": 5701
+}

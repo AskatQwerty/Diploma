@@ -1,0 +1,6 @@
+category,split,n,single_choice,median_cheap_chars,improved,harmed,both_right,both_wrong
+arc-challenge,dev,1463,1463,2.0,207,14,1200,42
+grade-school-math,dev,1475,0,366.0,217,64,1023,171
+grade-school-math,train,5959,0,373.0,840,291,4192,636
+hellaswag,dev,2042,2041,2.0,622,140,1063,217
+hellaswag,train,7915,7912,2.0,2528,493,4146,748

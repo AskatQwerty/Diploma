@@ -1,0 +1,8 @@
+{
+  "seeds": [17, 29, 43], "split_seed": 911, "batch_seed": 912, "stream_seed": 930,
+  "classifier_originals": 28000, "epochs": 4, "train_batch": 128, "cnn_lr": 0.0015,
+  "controller_streams": 8, "validation_streams": 3, "batches_per_stream": 60,
+  "batch": 24, "future_batches": 3, "history": 4, "budget_period": 4,
+  "adapt_lr_grid": [0.005, 0.02, 0.05], "calibration_streams": 3, "meaningful_ce": 0.01, "blur_kernel": 5,
+  "controller_epochs": 120, "controller_lr": 0.008, "threads": 2
+}

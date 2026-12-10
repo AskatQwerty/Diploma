@@ -1,0 +1,12 @@
+{
+  "seconds": 397.03,
+  "device": "CPU, 2 threads",
+  "python": "3.13.11",
+  "numpy": "2.5.3",
+  "torch": "2.14.0+cpu",
+  "matplotlib": "3.11.2",
+  "pillow": "12.3.0",
+  "onnxruntime": "1.30.0",
+  "lmdb": "1.7.5",
+  "protocol_sha256": "29785c45ca0380f82e4da96f712879991a97f0b63845758128d5dcec146f0f0a"
+}

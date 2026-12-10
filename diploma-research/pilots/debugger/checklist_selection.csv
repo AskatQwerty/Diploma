@@ -1,0 +1,7 @@
+actions,correct,n,selected
+reset_lr/no_augmentation,38,40,False
+reset_lr/verified_labels,38,40,False
+reset_lr/trusted_batch,32,40,False
+no_augmentation/verified_labels,40,40,True
+no_augmentation/trusted_batch,36,40,False
+verified_labels/trusted_batch,36,40,False

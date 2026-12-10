@@ -1,0 +1,6 @@
+{
+  "seeds": [17, 29, 43], "split_seed": 701, "batch_order_seed": 702,
+  "source_per_class": 1600, "buffer_per_class": 200, "validation_per_class": 120,
+  "rare_fraction": 0.03, "new_fraction": 0.30, "reset_channels": 5, "tail_fraction": 0.02,
+  "epochs": 3, "adapt_steps": 300, "batch": 64, "threads": 2, "lr": 0.002
+}

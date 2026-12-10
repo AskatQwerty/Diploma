@@ -1,0 +1,10 @@
+{
+  "seconds": 37.3,
+  "python": "3.11.18",
+  "torch": "2.13.0+cu126",
+  "numpy": "2.4.6",
+  "pillow": "12.3.0",
+  "matplotlib": "3.11.2",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "images_sha256": "b0b802f4947f2f525cc61c368cf7d31adf94327896047762691d2ae8b9b88190"
+}

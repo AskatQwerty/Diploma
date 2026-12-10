@@ -1,0 +1,17 @@
+{
+  "dataset_revision": "6f988697c573de9b18a7020cca23eb4d53c1f332",
+  "model_url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/rec/en_PP-OCRv4_rec_mobile.onnx",
+  "model_sha256": "e8770c967605983d1570cdf5352041dfb68fa0c21664f49f47b155abd3e0e318",
+  "mdb_sha256": {
+    "train1": "3eeac271f8e124a9ef58fdc84dff48ed2dcf199d101288fbb31196c7f3b4d151",
+    "train2": "d92eb5ee2022af0111258905ebd2e3cbcfc76e8e55a85e8c4cfee201d1d8002a"
+  },
+  "selection_seed": 958,
+  "seeds": [19, 39, 59],
+  "per_shard_limit": {"fit": 900, "cal": 180, "val": 250},
+  "epochs": 5, "batch": 32, "learning_rate": 0.001,
+  "coverage": [0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+  "bootstrap_draws": 400,
+  "range_train1": [53768978, 141857623, 88088576],
+  "range_train2": [33383046, 53760715, 20377600]
+}

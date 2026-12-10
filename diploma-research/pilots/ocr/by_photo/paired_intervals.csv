@@ -1,0 +1,7 @@
+shard,fusion,comparison,delta_correct,delta_per100,lo95,hi95
+all,forced,disagreement_minus_confidence,-1,-0.2680965147453083,-1.3404825737265416,0.5361930294906166
+all,optional,disagreement_minus_confidence,-1,-0.2680965147453083,-1.3404825737265416,0.5361930294906166
+train1,forced,disagreement_minus_confidence,-1,-0.2777777777777778,-1.3888888888888888,0.5555555555555556
+train1,optional,disagreement_minus_confidence,-1,-0.2777777777777778,-1.3888888888888888,0.5555555555555556
+train2,forced,disagreement_minus_confidence,0,0.0,0.0,0.0
+train2,optional,disagreement_minus_confidence,0,0.0,0.0,0.0

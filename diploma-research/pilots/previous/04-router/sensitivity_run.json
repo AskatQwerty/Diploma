@@ -1,0 +1,10 @@
+{
+  "seconds": 35.640849600000365,
+  "controller_process_seconds": {
+    "grade-school-math": {
+      "question": 0.09375,
+      "format": 0.28125,
+      "text": 0.40625
+    }
+  }
+}

@@ -1,0 +1,7 @@
+shard,fusion,n,base_correct,final_correct,fixed,spoiled,accepted,base_deleted,end_deleted,ref_chars,diff_vs_confidence
+all,forced,373,70,137,68,1,373,1147,552,2604,-4
+train1,forced,360,63,128,66,1,360,1134,547,2523,-5
+train2,forced,13,7,9,2,0,13,13,5,81,1
+all,optional,373,70,137,68,1,304,1147,553,2604,-1
+train1,optional,360,63,128,66,1,294,1134,548,2523,-2
+train2,optional,13,7,9,2,0,10,13,5,81,1
