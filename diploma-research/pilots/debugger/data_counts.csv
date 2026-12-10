@@ -1,0 +1,6 @@
+role,available_ids,unique_training_ids,unique_monitor_ids,runs
+train,24000,18765,2320,160
+select,8000,6047,618,40
+iid,10000,7736,901,60
+transfer,10000,7736,884,60
+forum,8000,5671,493,12

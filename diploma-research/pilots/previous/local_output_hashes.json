@@ -1,0 +1,34 @@
+{
+  "02-ocr/manifest.csv": {
+    "rows": 2660,
+    "sha256": "e23d493d860b9f35c287dcd99847f692ab67cc2be5191158a5a689b01c16baca"
+  },
+  "02-ocr/reads.csv": {
+    "rows": 2580,
+    "sha256": "c4d573e256606414c6968f15b59d0186f642d782caaab4d11949dc096928d0b2"
+  },
+  "03-search/candidate_pool.csv": {
+    "rows": 649,
+    "sha256": "84541ba1d61559600a4f4a360b9f033cfb44d88493a6721474907ed3de7de241"
+  },
+  "03-search/per_query.csv": {
+    "rows": 360,
+    "sha256": "ad48413792aab8a728b045e347b9f60bc298d4ba9c385aed6c4c0ec63bdd602f"
+  },
+  "03-search/spelling_per_query.csv": {
+    "rows": 120,
+    "sha256": "aa743df5ed480e14865f0b2efd2bb1072200c5de54c88fbbe0ba613a8f6342af"
+  },
+  "04-router/parser_audit.csv": {
+    "rows": 12,
+    "sha256": "e732443e74e7cf3abae695eef9e6666e6bb36ab0c173ddf27096c9694da8c6bc"
+  },
+  "04-router/split.csv": {
+    "rows": 18854,
+    "sha256": "d8433f70532766c9b20d5647b2e7fea8873eefa0f8a4664b338096c96468b7f9"
+  },
+  "04-router/validation_pairs.csv": {
+    "rows": 4980,
+    "sha256": "0b05bc98d303521668f91263d6fa20a7a05946d1aa307d8264600a83e74df18e"
+  }
+}

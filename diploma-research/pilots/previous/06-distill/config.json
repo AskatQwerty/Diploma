@@ -1,0 +1,19 @@
+{
+  "generator_seed": 721,
+  "train_objects": 8000,
+  "validation_objects": 2000,
+  "reserved_final_objects": 2000,
+  "image_size": 32,
+  "teacher_seed": 720,
+  "student_seeds": [23, 41, 67],
+  "teacher_epochs": 14,
+  "student_epochs": 7,
+  "batch": 160,
+  "learning_rate": 0.002,
+  "teacher_class_background_match": 0.8,
+  "distillation_weight": 0.5,
+  "temperature": 2.0,
+  "validation_match_rates": [0.1, 0.5, 0.9],
+  "bootstrap_draws": 500,
+  "methods": ["labels", "mean_kd", "gap", "random", "object_weight", "stable"]
+}

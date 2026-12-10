@@ -1,0 +1,10 @@
+﻿method,variant,questions,hits,hit5,ci_low,ci_high,lost,gained,delta,paired_low,paired_high
+BM25,original,40,26,0.65,0.5,0.8,0,0,0.0,0.0,0.0
+BM25,folded_input,40,10,0.25,0.125,0.375,17,1,-0.4,-0.575,-0.225
+BM25,transposition,40,17,0.425,0.275,0.575,9,0,-0.225,-0.375,-0.1
+BM25-fold,original,40,26,0.65,0.5,0.8,0,0,0.0,0.0,0.0
+BM25-fold,folded_input,40,26,0.65,0.5,0.8,0,0,0.0,0.0,0.0
+BM25-fold,transposition,40,17,0.425,0.275,0.575,9,0,-0.225,-0.375,-0.1
+E5-small,original,40,21,0.525,0.375,0.675,0,0,0.0,0.0,0.0
+E5-small,folded_input,40,11,0.275,0.15,0.4,12,2,-0.25,-0.425,-0.1
+E5-small,transposition,40,19,0.475,0.325,0.625,4,2,-0.05,-0.175,0.075

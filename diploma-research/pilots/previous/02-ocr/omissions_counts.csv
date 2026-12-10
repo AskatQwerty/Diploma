@@ -1,0 +1,13 @@
+seed,split,read,crops,empty_reads,positive_crops,missing_chars,missing_chars_on_empty_reads,reference_chars
+19,cal,raw,360,60,185,553,206,1627
+19,cal,restored,360,71,187,578,247,1627
+19,val,raw,500,101,229,733,369,2452
+19,val,restored,500,91,231,734,332,2452
+39,cal,raw,360,60,185,553,206,1627
+39,cal,restored,360,64,190,576,207,1627
+39,val,raw,500,101,229,733,369,2452
+39,val,restored,500,93,234,747,339,2452
+59,cal,raw,360,60,185,553,206,1627
+59,cal,restored,360,75,187,568,247,1627
+59,val,raw,500,101,229,733,369,2452
+59,val,restored,500,101,230,732,375,2452

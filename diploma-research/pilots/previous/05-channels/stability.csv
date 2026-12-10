@@ -1,0 +1,4 @@
+seed,low5_overlap_across_buffer_halves,rank_correlation_halves,rank_correlation_buffer_rare_to_new_rare,zero_activation_channels,zero_tail_channels
+17,5,0.8040593286494926,0.7813526081727845,9,9
+29,5,0.7852178874973721,0.8306153707541221,10,10
+43,5,0.8595167801409894,0.6883292161233958,16,16

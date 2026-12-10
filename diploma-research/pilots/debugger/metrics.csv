@@ -1,0 +1,13 @@
+role,policy,runs,correct,accuracy,diagnostic_steps
+iid,logs,60,47,0.7833333333333333,0
+iid,logs12,60,48,0.8,12
+iid,fixed,60,58,0.9666666666666667,12
+iid,active,60,58,0.9666666666666667,12
+transfer,logs,60,48,0.8,0
+transfer,logs12,60,48,0.8,12
+transfer,fixed,60,60,1.0,12
+transfer,active,60,60,1.0,12
+forum,logs,12,11,0.9166666666666666,0
+forum,logs12,12,12,1.0,12
+forum,fixed,12,11,0.9166666666666666,12
+forum,active,12,11,0.9166666666666666,12

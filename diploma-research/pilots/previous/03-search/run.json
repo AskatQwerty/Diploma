@@ -1,0 +1,43 @@
+{
+  "train_questions": 3487,
+  "train_pairs": 7451,
+  "validation_questions": 548,
+  "validation_pairs": 998,
+  "eligible": 526,
+  "counts": {
+    "corpus_rows": 825309,
+    "blank_titles": 0,
+    "blank_bodies": 0,
+    "short_distractors_skipped": 52413,
+    "random_pool": 771696,
+    "judged_in_index": 60,
+    "same_article_sample": 1140,
+    "random_sample": 3800
+  },
+  "queries_changed": {
+    "original": 0,
+    "folded_input": 38,
+    "transposition": 40
+  },
+  "unique_pooled_q_doc": 649,
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "hashes": {
+    "kazqad-qrels-v1.0-train.tsv": "13edbbf35b66c524a196ffda655fc40c004da40c736f5e898f4d30f87b8b6a4c",
+    "kazqad-topics-v1.0-kk-train.tsv": "bb5534905423c4ac0091688bf7f6171e421e68473951de311142a7d5992cf2ac",
+    "kazqad-qrels-v1.0-validation.tsv": "502465bea5b0fb9926cf33c9dcdf78d74e8b0dc8ed3277830d121f3a23af92d0",
+    "kazqad-topics-v1.0-kk-validation.tsv": "87d17c8c69ab0c936d477527c7562488e8434d4eacb8438d982b48b162bb3eb0",
+    "kazqad-corpus-v1.0-kk-part-1.jsonl.gz": "22e176f9b66c238144d73c3f35a30b62b2a310891faf17039d736fb2973f286b",
+    "kazqad-corpus-v1.0-kk-part-2.jsonl.gz": "fd8f8014670f65a902424f1cf9ba679ef76a2aa24e5746467c83254a5e7b73e8",
+    "kazqad-corpus-v1.0-kk-part-3.jsonl.gz": "d6289d96abd7e0643fd7385460c03e531eeb8e4accb4893d9f80bab2752349bf",
+    "model_quantized.onnx": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+    "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+  },
+  "versions": {
+    "onnxruntime": "1.30.0",
+    "tokenizers": "0.21.4",
+    "python": "3.13.11",
+    "numpy": "2.5.3",
+    "matplotlib": "3.11.2"
+  },
+  "wall_seconds": 171.47
+}

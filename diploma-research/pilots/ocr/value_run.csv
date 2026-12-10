@@ -1,0 +1,2 @@
+seconds,fit_words,fit_photo_groups,fit_counterfactuals,fit_positive,fit_negative,fit_zero,validation_words,validation_photos,features,ridge
+59.9,480,119,1440,179,23,1238,373,59,15,12

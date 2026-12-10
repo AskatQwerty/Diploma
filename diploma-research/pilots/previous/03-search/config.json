@@ -1,0 +1,16 @@
+{
+  "seed": 31415,
+  "index_size": 5000,
+  "questions": 40,
+  "max_thematic_distractors": 1200,
+  "bm25_k1": 1.2,
+  "bm25_b": 0.75,
+  "fold_from": "әғқңөұүһі",
+  "fold_to": "агкноуухи",
+  "max_tokens": 128,
+  "batch_size": 16,
+  "cpu_threads": 3,
+  "bootstrap_samples": 5000,
+  "data_revision": "ab8684a667109f2a7345f4f89ab3b123e8d78e1f",
+  "model_revision": "761b726dd34fb83930e26aab4e9ac3899aa1fa78"
+}

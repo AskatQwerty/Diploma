@@ -1,0 +1,30 @@
+{
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "logical_cpus": 16,
+  "blas_threads": 1,
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "matplotlib": "3.10.6"
+  },
+  "elapsed_seconds": 88.6605866000009,
+  "controller_process_seconds": {
+    "arc-challenge": {
+      "question": 0.140625,
+      "format": 0.359375,
+      "text": 0.359375
+    },
+    "grade-school-math": {
+      "question": 0.15625,
+      "format": 0.4375,
+      "text": 0.609375
+    }
+  },
+  "source_shape": [
+    36497,
+    37
+  ]
+}

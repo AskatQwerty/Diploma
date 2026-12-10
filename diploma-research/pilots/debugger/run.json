@@ -1,0 +1,14 @@
+{
+  "torch": "2.13.0+cu126",
+  "sklearn": "1.9.1",
+  "numpy": "2.4.6",
+  "python": "3.11.18",
+  "matplotlib": "3.11.2",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "fixed": [
+    "no_augmentation",
+    "verified_labels"
+  ],
+  "simulation_seconds": 323.44,
+  "total_seconds": 350.75
+}

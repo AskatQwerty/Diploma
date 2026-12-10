@@ -1,0 +1,4 @@
+category,source_rows,fractional_pair,cheap_label_flips_vs_last_number,strong_label_flips_vs_last_number,unparsed_cheap,unparsed_strong,complete_rows,unique_exact_questions,retained_groups
+grade-school-math,7450,7449,123.0,176.0,3.0,0.0,7450,7450,7434
+hellaswag,10042,0,0.0,0.0,0.0,0.0,10042,10042,9957
+arc-challenge,1470,0,0.0,0.0,0.0,0.0,1470,1470,1463
